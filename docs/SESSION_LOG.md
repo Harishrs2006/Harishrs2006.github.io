@@ -11,3 +11,4 @@ listed as merged; open PRs are listed as "In review".
 ## Log
 - 2026-12-12 IST: redesigned the site (sections, stats, light/dark theme, mobile menu) and removed
   contribution claims that had no merged pull request behind them.
+- 2026-12-13 IST: added Cogniflix, Purnazen Wellness and Medical Transcription to Projects.
