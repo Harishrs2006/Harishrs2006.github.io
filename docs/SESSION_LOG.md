@@ -13,3 +13,4 @@ listed as merged; open PRs are listed as "In review".
   contribution claims that had no merged pull request behind them.
 - 2026-12-13 IST: added Cogniflix, Purnazen Wellness and Medical Transcription to Projects.
 - 2026-12-13 IST: open source experience now describes CNCF project areas instead of naming projects (owner request).
+- 2026-12-13 IST: added Error Log Classifier to Projects. No code link until its src/ folder is pushed.
